@@ -1,0 +1,631 @@
+{
+  "schema": 2,
+  "modelName": "Q 达鸭 Qoduck · Commercial NB3 Live2D",
+  "version": "1.0.0-nb3-native-rgba",
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headPivot": [
+    432.0,
+    656.0
+  ],
+  "neckPivot": [
+    432.0,
+    684.0
+  ],
+  "eyeLCenter": [
+    489.34,
+    464.05
+  ],
+  "eyeRCenter": [
+    373.57,
+    464.18
+  ],
+  "mouthCenter": [
+    432.0,
+    556.0
+  ],
+  "parts": [
+    {
+      "id": "arm_R",
+      "name": "Right Fluffy Wing",
+      "nameZh": "右毛绒小翅膀",
+      "group": "body",
+      "zIndex": 0,
+      "pivot": [
+        264.0,
+        696.0
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "./characters/qoduck/parts/arm_R.png",
+      "bounds": {
+        "x": 111,
+        "y": 649,
+        "w": 192,
+        "h": 203
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Fluffy Wing",
+      "nameZh": "左毛绒小翅膀",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        600.0,
+        696.0
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "./characters/qoduck/parts/arm_L.png",
+      "bounds": {
+        "x": 561,
+        "y": 650,
+        "w": 192,
+        "h": 202
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Plush Belly & Webbed Feet",
+      "nameZh": "毛绒圆肚皮与橘色鸭掌",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        432.0,
+        684.0
+      ],
+      "meshCols": 16,
+      "meshRows": 32,
+      "src": "./characters/qoduck/parts/body_inner.png",
+      "bounds": {
+        "x": 204,
+        "y": 601,
+        "w": 456,
+        "h": 479
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Head-Belly Contact Shadow",
+      "nameZh": "头肚柔和投影",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        678.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/neck_shadow.png",
+      "bounds": {
+        "x": 310,
+        "y": 652,
+        "w": 245,
+        "h": 65
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "ahoge",
+      "name": "Bouncy 3-Tuft Crown Feathers",
+      "nameZh": "头顶三根高弹呆毛",
+      "group": "hair",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        224.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/qoduck/parts/ahoge.png",
+      "bounds": {
+        "x": 336,
+        "y": 113,
+        "w": 191,
+        "h": 123
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Plush Yellow Duck Head (4x4 Bezier)",
+      "nameZh": "羊毛毡圆脸底模（四阶贝塞尔）",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        656.0
+      ],
+      "meshCols": 16,
+      "meshRows": 16,
+      "src": "./characters/qoduck/parts/face_base.png",
+      "bounds": {
+        "x": 145,
+        "y": 199,
+        "w": 572,
+        "h": 493
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Eye Socket (Mask)",
+      "nameZh": "右眼眶（蒙版）",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        373.57,
+        464.18
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 304,
+        "y": 411,
+        "w": 140,
+        "h": 108
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Eye Socket (Mask)",
+      "nameZh": "左眼眶（蒙版）",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        489.34,
+        464.05
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 421,
+        "y": 410,
+        "w": 138,
+        "h": 109
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Glossy Bean Eye",
+      "nameZh": "右黑豆眼（视线跟随）",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        373.57,
+        464.18
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 339,
+        "y": 415,
+        "w": 70,
+        "h": 98
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Glossy Bean Eye",
+      "nameZh": "左黑豆眼（视线跟随）",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        489.34,
+        464.05
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 452,
+        "y": 415,
+        "w": 71,
+        "h": 98
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Specular Catchlight",
+      "nameZh": "右眼果冻高光",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        373.57,
+        464.18
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 341,
+        "y": 427,
+        "w": 46,
+        "h": 40
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Specular Catchlight",
+      "nameZh": "左眼果冻高光",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        489.34,
+        464.05
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 457,
+        "y": 426,
+        "w": 45,
+        "h": 41
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Golden Starry Sparkle",
+      "nameZh": "右眼金色星芒",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        373.57,
+        464.18
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 351,
+        "y": 436,
+        "w": 50,
+        "h": 73
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Golden Starry Sparkle",
+      "nameZh": "左眼金色星芒",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        489.34,
+        464.05
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 464,
+        "y": 436,
+        "w": 49,
+        "h": 73
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Happy Closed Arc",
+      "nameZh": "右眼微笑闭眼",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        373.57,
+        464.18
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 311,
+        "y": 419,
+        "w": 129,
+        "h": 70
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Happy Closed Arc",
+      "nameZh": "左眼微笑闭眼",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        489.34,
+        464.05
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 425,
+        "y": 419,
+        "w": 129,
+        "h": 93
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Signature Thick Brow",
+      "nameZh": "右标志性浓黑粗眉",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        374.0,
+        392.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/brow_R.png",
+      "bounds": {
+        "x": 310,
+        "y": 360,
+        "w": 133,
+        "h": 81
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Signature Thick Brow",
+      "nameZh": "左标志性浓黑粗眉",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        490.0,
+        392.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/brow_L.png",
+      "bounds": {
+        "x": 422,
+        "y": 358,
+        "w": 132,
+        "h": 83
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Beak Interior Cavity (Mask)",
+      "nameZh": "鸭嘴口腔内壁（蒙版）",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        432.0,
+        556.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 321,
+        "y": 538,
+        "w": 223,
+        "h": 82
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Cute Pink Duck Tongue",
+      "nameZh": "粉嫩小鸭舌（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        432.0,
+        556.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/qoduck/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 383,
+        "y": 585,
+        "w": 83,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Quacking Orange Beak",
+      "nameZh": "张嘴嘎嘎大鸭嘴（A/I/E）",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        432.0,
+        556.0
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "./characters/qoduck/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 272,
+        "y": 472,
+        "w": 321,
+        "h": 203
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Puckered O/U Duck Beak",
+      "nameZh": "嘟嘟小圆鸭嘴（O/U）",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        432.0,
+        556.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/mouth_pout.png",
+      "bounds": {
+        "x": 342,
+        "y": 478,
+        "w": 181,
+        "h": 157
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Plump Closed Tangerine Beak",
+      "nameZh": "闭合圆润橘色鸭嘴",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        432.0,
+        556.0
+      ],
+      "meshCols": 10,
+      "meshRows": 6,
+      "src": "./characters/qoduck/parts/mouth_closed.png",
+      "bounds": {
+        "x": 288,
+        "y": 482,
+        "w": 297,
+        "h": 147
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "prop_orange_hat",
+      "name": "Orange Fruit Hood",
+      "nameZh": "🍊 橘子头套",
+      "group": "accessory",
+      "zIndex": 23,
+      "pivot": [
+        432.0,
+        445.0
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/qoduck/parts/prop_orange_hat.png",
+      "bounds": {
+        "x": 144,
+        "y": 160,
+        "w": 576,
+        "h": 548
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "prop_blueberry_hat",
+      "name": "Blueberry Felt Hood",
+      "nameZh": "🫐 蓝莓头套",
+      "group": "accessory",
+      "zIndex": 24,
+      "pivot": [
+        432.0,
+        445.0
+      ],
+      "meshCols": 12,
+      "meshRows": 12,
+      "src": "./characters/qoduck/parts/prop_blueberry_hat.png",
+      "bounds": {
+        "x": 125,
+        "y": 97,
+        "w": 612,
+        "h": 612
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "prop_magnifier_hand_R",
+      "name": "Debug Magnifying Glass",
+      "nameZh": "🔍 查 Bug 放大镜",
+      "group": "accessory",
+      "zIndex": 25,
+      "pivot": [
+        190.0,
+        790.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/qoduck/parts/prop_magnifier_hand_R.png",
+      "bounds": {
+        "x": 47,
+        "y": 692,
+        "w": 379,
+        "h": 335
+      },
+      "visible": false,
+      "opacity": 1
+    },
+    {
+      "id": "prop_shuriken_hand_L",
+      "name": "Stealth Ninja Shuriken",
+      "nameZh": "🥷 忍者手里剑",
+      "group": "accessory",
+      "zIndex": 26,
+      "pivot": [
+        675.0,
+        780.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/qoduck/parts/prop_shuriken_hand_L.png",
+      "bounds": {
+        "x": 437,
+        "y": 692,
+        "w": 382,
+        "h": 335
+      },
+      "visible": false,
+      "opacity": 1
+    }
+  ]
+}

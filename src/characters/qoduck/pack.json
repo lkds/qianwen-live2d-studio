@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "qoduck",
+  "order": -0.5,
+  "accent": "#F97316",
+  "assetBase": "./characters/qoduck",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.0,
+      "offsetY": 0
+    }
+  },
+  "props": [
+    {
+      "id": "prop_orange_hat",
+      "icon": "🍊",
+      "attach": "head",
+      "label": {
+        "zh-CN": "橘子头套",
+        "zh-TW": "橘子頭套",
+        "en": "Orange Hood",
+        "ja": "みかんフード",
+        "ko": "오렌지 후드"
+      },
+      "keywords": "橘子 橙子 水果头套 头套 orange fruit hood hat"
+    },
+    {
+      "id": "prop_blueberry_hat",
+      "icon": "🫐",
+      "attach": "head",
+      "label": {
+        "zh-CN": "蓝莓头套",
+        "zh-TW": "藍莓頭套",
+        "en": "Blueberry Hood",
+        "ja": "ブルーベリーフード",
+        "ko": "블루베리 후드"
+      },
+      "keywords": "蓝莓 水果头套 毛绒头套 blueberry fruit hood hat"
+    },
+    {
+      "id": "prop_magnifier_hand_R",
+      "icon": "🔍",
+      "attach": "hand_R",
+      "label": {
+        "zh-CN": "查 Bug 放大镜",
+        "zh-TW": "查 Bug 放大鏡",
+        "en": "Debug Magnifier",
+        "ja": "デバッグ虫眼鏡",
+        "ko": "디버그 돋보기"
+      },
+      "keywords": "放大镜 查bug 审代码 debug magnifier code review"
+    },
+    {
+      "id": "prop_shuriken_hand_L",
+      "icon": "🥷",
+      "attach": "hand_L",
+      "label": {
+        "zh-CN": "忍者手里剑",
+        "zh-TW": "忍者手裡劍",
+        "en": "Stealth Shuriken",
+        "ja": "忍者手裏剣",
+        "ko": "닌자 수리검"
+      },
+      "keywords": "手里剑 忍者 stealth shuriken ninja qoder"
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "Q 达鸭",
+      "studioTitle": "Q 达鸭 Studio",
+      "tagline": "Qoder 羊毛毡小黄鸭 · 27 件原生 RGBA（含 4 件官方梗道具）",
+      "featureHint": "高弹三根呆毛、可动粗眉嘎嘎嘴，支持橘子/蓝莓头套、放大镜与手里剑",
+      "keywords": "q达鸭 qoduck qoder 鸭子 小黄鸭 橘子头套 蓝莓头套 放大镜 手里剑 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Q 達鴨",
+      "studioTitle": "Q 達鴨 Studio",
+      "tagline": "Qoder 羊毛氈小黃鴨 · 27 件原生 RGBA（含 4 件官方梗道具）",
+      "featureHint": "高彈三根呆毛、可動粗眉嘎嘎嘴，支援橘子/藍莓頭套、放大鏡與手裡劍",
+      "keywords": "q達鴨 qoduck qoder 鴨子 小黃鴨 橘子頭套 藍莓頭套 放大鏡 手裡劍 換角色 switch character"
+    },
+    "en": {
+      "name": "Qoduck",
+      "studioTitle": "Qoduck Studio",
+      "tagline": "Qoder Wool-Felt Duck · 27 Native RGBA Parts (4 Official Props)",
+      "featureHint": "Bouncy 3-tuft ahoge, expressive brows, quacking beak, fruit hoods, magnifier & shuriken",
+      "keywords": "qoduck qoder duck plush orange blueberry hood magnifier shuriken switch character"
+    },
+    "ja": {
+      "name": "Qダック",
+      "studioTitle": "Qダック Studio",
+      "tagline": "Qoder 羊毛フェルトアヒル · 27パーツ（公式小物4種）",
+      "featureHint": "弾むアホ毛・可動太眉・みかん/ブルーベリーフード・虫眼鏡＆手裏剣",
+      "keywords": "qoduck qoder アヒル みかん ブルーベリー 虫眼鏡 手裏剣 キャラ切替"
+    },
+    "ko": {
+      "name": "큐덕",
+      "studioTitle": "큐덕 Studio",
+      "tagline": "Qoder 양모 펠트 오리 · 27파츠 (공식 소품 4종)",
+      "featureHint": "통통 튀는 바보털, 움직이는 굵은 눈썹, 과일 후드, 돋보기 & 수리검",
+      "keywords": "qoduck qoder 오리 오렌지 블루베리 후드 돋보기 수리검 캐릭터 전환"
+    }
+  }
+}
