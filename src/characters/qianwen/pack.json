@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "qianwen",
+  "order": -1,
+  "accent": "#5B6EE8",
+  "assetBase": "./characters/qianwen",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 7
+    }
+  },
+  "props": [
+    {
+      "id": "prop_fan_hand_R",
+      "icon": "🪭",
+      "attach": "hand_R",
+      "label": {
+        "zh-CN": "淡蓝花纹折扇",
+        "zh-TW": "淡藍花紋摺扇",
+        "en": "Floral Folding Fan",
+        "ja": "花柄の扇子",
+        "ko": "꽃무늬 접이식 부채"
+      },
+      "keywords": "折扇 扇子 淡蓝折扇 国风 fan folding fan hand"
+    },
+    {
+      "id": "prop_bag_hand_L",
+      "icon": "👜",
+      "attach": "hand_L",
+      "label": {
+        "zh-CN": "千问青花口金包",
+        "zh-TW": "千問青花口金包",
+        "en": "Qwen Clasp Bag",
+        "ja": "Qwen 青花ポーチ",
+        "ko": "Qwen 청화 파우치"
+      },
+      "keywords": "口金包 锦囊 小包 青花包 qwen bag pouch handbag"
+    }
+  ],
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "千问大小姐",
+      "studioTitle": "千问大小姐 Studio",
+      "tagline": "国风青花大小姐 · 42 件原生 RGBA 精模（含折扇与口金包）",
+      "featureHint": "左侧麻花辫三段物理摆动、双层百褶裙摆与可切换折扇/口金包",
+      "keywords": "千问大小姐 千问 qianwen qwen 大小姐 折扇 口金包 国风 青花 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "千問大小姐",
+      "studioTitle": "千問大小姐 Studio",
+      "tagline": "國風青花大小姐 · 42 件原生 RGBA 精模（含摺扇與口金包）",
+      "featureHint": "左側麻花辮三段物理擺動、雙層百褶裙擺與可切換摺扇/口金包",
+      "keywords": "千問大小姐 千問 qianwen qwen 大小姐 摺扇 口金包 國風 青花 換角色 switch character"
+    },
+    "en": {
+      "name": "Miss Qwen",
+      "studioTitle": "Miss Qwen Studio",
+      "tagline": "Neo-Chinese Lady · 42 Native RGBA Parts (Fan & Qwen Bag)",
+      "featureHint": "3-step braided hair physics, layered pleated skirt, toggleable fan & Qwen clasp bag",
+      "keywords": "miss qwen qianwen folding fan clasp bag porcelain switch character"
+    },
+    "ja": {
+      "name": "千問お嬢様",
+      "studioTitle": "千問お嬢様 Studio",
+      "tagline": "中華風お嬢様 · 42パーツ（扇子＆Qwenポーチ付き）",
+      "featureHint": "三つ編み物理揺れ・二層プリーツスカート・扇子＆ポーチ切替",
+      "keywords": "千問お嬢様 qwen qianwen 扇子 ポーチ キャラ切替"
+    },
+    "ko": {
+      "name": "첸원 아가씨",
+      "studioTitle": "첸원 아가씨 Studio",
+      "tagline": "국풍 아가씨 · 42파츠 네이티브 RGBA (부채 & 파우치)",
+      "featureHint": "땋은 머리 3단 물리, 플리츠 스커트, 접이식 부채 및 Qwen 파우치",
+      "keywords": "첸원 아가씨 qwen qianwen 부채 파우치 캐릭터 전환"
+    }
+  }
+}
